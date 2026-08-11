@@ -9,3 +9,16 @@ Suah Kim (skim460)
 
 
 ## Contributions
+
+### Aditeya Anand (aana050)
+
+- Set up Snyk read-only monitoring for the FairShare Maven backend and npm frontend under
+  [issue #21](https://github.com/se310-fairshare/fairshare/issues/21).
+- Verified the initial scan results and audited all eight transitive backend findings against
+  the Maven dependency tree and upstream security advisories.
+- Created four atomic, unassigned remediation issues
+  ([#30](https://github.com/se310-fairshare/fairshare/issues/30),
+  [#31](https://github.com/se310-fairshare/fairshare/issues/31),
+  [#32](https://github.com/se310-fairshare/fairshare/issues/32), and
+  [#33](https://github.com/se310-fairshare/fairshare/issues/33)) for team approval and later
+  implementation.
