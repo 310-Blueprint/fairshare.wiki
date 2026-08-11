@@ -22,3 +22,7 @@ Suah Kim (skim460)
   [#32](https://github.com/se310-fairshare/fairshare/issues/32), and
   [#33](https://github.com/se310-fairshare/fairshare/issues/33)) for team approval and later
   implementation.
+- Set up the Spring Data JPA and MySQL persistence foundation for
+  [issue #22](https://github.com/se310-fairshare/fairshare/issues/22), including
+  environment-only credentials and a Testcontainers integration test that writes to and reads
+  from an isolated MySQL database.
