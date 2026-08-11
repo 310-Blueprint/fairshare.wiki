@@ -15,8 +15,19 @@ Feature-specific entities, repositories, services, and UI work are outside issue
 
 ## Required local configuration
 
-Install MySQL 8, create a local database, and give a local development user access to it. Set
-these variables before starting the backend:
+Install MySQL 8.4. Then sign in to MySQL as an administrative user (for a standard local
+installation, run `mysql -u root -p`) and create the local database and development user:
+
+```sql
+CREATE DATABASE fairshare;
+CREATE USER 'fairshare_dev'@'localhost' IDENTIFIED BY 'your-local-password';
+GRANT ALL PRIVILEGES ON fairshare.* TO 'fairshare_dev'@'localhost';
+FLUSH PRIVILEGES;
+```
+
+Replace `your-local-password` with a password used only for local development. Set these
+variables before starting the backend, using the same password for
+`SPRING_DATASOURCE_PASSWORD`:
 
 | Environment variable | Purpose | Example |
 | --- | --- | --- |
@@ -62,5 +73,6 @@ Set-Location backend
 ```
 
 Testcontainers starts `mysql:8.4` automatically. No local database credentials are used by this
-test. On a machine without Docker, the MySQL integration test is skipped; GitHub Actions runs the
-same Maven command on its Docker-enabled Ubuntu runner.
+test. Docker must be available: verification fails rather than silently skipping the persistence
+test when Docker is unavailable. GitHub Actions runs the same Maven command on its Docker-enabled
+Ubuntu runner.
