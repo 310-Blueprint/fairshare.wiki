@@ -71,13 +71,14 @@ cd backend
 Production migration files are stored in
 `backend/src/main/resources/db/migration`. Spring Boot applies pending migrations automatically
 when the backend starts and records them in the `flyway_schema_history` table.
+The current `V1__create_users_table.sql` migration creates the `users` table.
 
 To add a schema change:
 
 1. Work from a feature branch for an approved issue.
 2. Find the highest production migration version in `backend/src/main/resources/db/migration`.
 3. Add a new file using `V<VERSION>__<DESCRIPTION>.sql`, for example
-   `V2__create_users_table.sql`.
+   `V2__create_groups_table.sql`.
 4. Put the required MySQL schema change in the new file. Include the matching JPA mapping change
    in the same pull request when applicable.
 5. Run the complete backend verification before requesting review.
@@ -98,7 +99,7 @@ Set-Location backend
 .\mvnw.cmd --batch-mode clean verify
 ```
 
-Testcontainers starts `mysql:8.4` automatically. Flyway applies the production baseline and the
+Testcontainers starts `mysql:8.4` automatically. Flyway applies the production migrations and the
 test-only `persistence_probe` migration before the test accesses the table. No local database
 credentials are used by this test. Docker must be available: verification fails rather than
 silently skipping the persistence test when Docker is unavailable. GitHub Actions runs the same
