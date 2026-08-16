@@ -1,5 +1,3 @@
-# macOS Setup: MySQL and Docker
-
 Companion to
 [MySQL Persistence Setup](https://github.com/se310-fairshare/fairshare/wiki/MySQL-Persistence-Setup),
 which describes what this configures and the migration workflow that follows it.

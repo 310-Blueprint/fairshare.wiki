@@ -1,5 +1,3 @@
-# MySQL Persistence Setup
-
 This page records the developer setup for
 [issue #22](https://github.com/se310-fairshare/fairshare/issues/22) and the database migration
 workflow for [issue #37](https://github.com/se310-fairshare/fairshare/issues/37).
