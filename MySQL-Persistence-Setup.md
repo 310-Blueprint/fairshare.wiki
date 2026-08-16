@@ -4,6 +4,18 @@ This page records the developer setup for
 [issue #22](https://github.com/se310-fairshare/fairshare/issues/22) and the database migration
 workflow for [issue #37](https://github.com/se310-fairshare/fairshare/issues/37).
 
+## Setting up a development machine
+
+Installing MySQL 8.4, installing a Docker runtime, creating the local database and setting the
+environment variables all differ by operating system. Follow the page for the platform in use, then
+return here for the migration workflow.
+
+- [macOS setup: MySQL and Docker](https://github.com/se310-fairshare/fairshare/wiki/macOS-Setup-MySQL-and-Docker)
+- [Windows setup: MySQL and Docker](https://github.com/se310-fairshare/fairshare/wiki/Windows-Setup-MySQL-and-Docker)
+
+Linux is not documented. The macOS page transfers apart from the Homebrew commands and the zsh
+configuration files.
+
 ## What the persistence foundation provides
 
 - Spring Data JPA for future entity and repository work.
@@ -15,56 +27,21 @@ workflow for [issue #37](https://github.com/se310-fairshare/fairshare/issues/37)
 
 Feature-specific entities, repositories, services, and UI work are outside issue #22.
 
-## Required local configuration
+## Credentials
 
-Install MySQL 8.4. Then sign in to MySQL as an administrative user (for a standard local
-installation, run `mysql -u root -p`) and create the local database and development user:
+The backend reads `SPRING_DATASOURCE_URL`, `SPRING_DATASOURCE_USERNAME` and
+`SPRING_DATASOURCE_PASSWORD`. Spring Boot maps these standard environment variables to its datasource
+configuration, so no matching entry in `application.properties` is required.
 
-```sql
-CREATE DATABASE fairshare;
-CREATE USER 'fairshare_dev'@'localhost' IDENTIFIED BY 'your-local-password';
-GRANT ALL PRIVILEGES ON fairshare.* TO 'fairshare_dev'@'localhost';
-FLUSH PRIVILEGES;
-```
+The platform pages show where to set them so that they persist across terminal sessions and are
+visible to IDE run configurations.
 
-Replace `your-local-password` with a password used only for local development. Set these
-variables before starting the backend, using the same password for
-`SPRING_DATASOURCE_PASSWORD`:
-
-| Environment variable | Purpose | Example |
-| --- | --- | --- |
-| `SPRING_DATASOURCE_URL` | JDBC connection URL | `jdbc:mysql://localhost:3306/fairshare` |
-| `SPRING_DATASOURCE_USERNAME` | Local MySQL username | `fairshare_dev` |
-| `SPRING_DATASOURCE_PASSWORD` | Local MySQL password | Use your own local password |
-
-Spring Boot maps these standard environment variables to its datasource configuration. Do not
-store their real values in Git, `application.properties`, or a committed environment file.
+Do not store their real values in Git, `application.properties`, or a committed environment file.
+The password is for local development only.
 
 Flyway applies pending migrations before Hibernate starts. The project defaults Hibernate schema
 handling to `validate`, so Hibernate checks that mapped entities match the migrated schema without
 creating or altering tables automatically.
-
-### PowerShell
-
-```powershell
-$env:SPRING_DATASOURCE_URL = "jdbc:mysql://localhost:3306/fairshare"
-$env:SPRING_DATASOURCE_USERNAME = "fairshare_dev"
-$env:SPRING_DATASOURCE_PASSWORD = "your-local-password"
-
-Set-Location backend
-.\mvnw.cmd spring-boot:run
-```
-
-### macOS or Linux
-
-```bash
-export SPRING_DATASOURCE_URL="jdbc:mysql://localhost:3306/fairshare"
-export SPRING_DATASOURCE_USERNAME="fairshare_dev"
-export SPRING_DATASOURCE_PASSWORD="your-local-password"
-
-cd backend
-./mvnw spring-boot:run
-```
 
 ## Database schema migrations
 
@@ -90,17 +67,14 @@ shared database. Add another migration to correct it. Invalid migration names fa
 Test-only migrations are stored in `backend/src/test/resources/db/migration`. They run after the
 production migrations during tests and are not packaged with the application.
 
-## Run the MySQL integration test
-
-Start Docker, then run the complete backend verification:
-
-```powershell
-Set-Location backend
-.\mvnw.cmd --batch-mode clean verify
-```
+## The MySQL integration test
 
 Testcontainers starts `mysql:8.4` automatically. Flyway applies the production migrations and the
 test-only `persistence_probe` migration before the test accesses the table. No local database
-credentials are used by this test. Docker must be available: verification fails rather than
-silently skipping the persistence test when Docker is unavailable. GitHub Actions runs the same
-Maven command on its Docker-enabled Ubuntu runner.
+credentials are used by this test.
+
+Docker must be available: verification fails rather than silently skipping the persistence test when
+Docker is unavailable. GitHub Actions runs the same Maven command on its Docker-enabled Ubuntu
+runner.
+
+The command to run it is on the platform pages, under verifying the stack.
