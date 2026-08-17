@@ -1,5 +1,5 @@
 - Setup date: 10 August 2026
-- Trakking issue: [#21](https://github.com/se310-fairshare/fairshare/issues/20)
+- Tracking issue: [#21](https://github.com/se310-fairshare/fairshare/issues/20)
 - Monitored target: `se310-fairshare/fairshare`
 - SonarCloud project dashboard: <https://sonarcloud.io/project/overview?id=se310-fairshare_fairshare> (sign-in required)
 - Analyse type: automatic
