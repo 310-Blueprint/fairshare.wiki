@@ -1,5 +1,3 @@
-# Authentication
-
 FairShare uses server-side session authentication provided by Spring Security. A user
 logs in once, the server issues a session cookie, and every subsequent request is
 identified by that cookie. This page explains how the pieces fit together and the rules
