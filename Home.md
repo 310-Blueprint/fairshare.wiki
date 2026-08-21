@@ -7,5 +7,6 @@ Welcome to the FairShare wiki!
   - [Windows setup: MySQL and Docker](Windows-Setup-MySQL-and-Docker)
 - [SonarCloud setup](SonarCloud-setup)
 - [Snyk dependency scanning](Snyk-Dependency-Scanning)
+- [Authentication](Authentication)
 - [Contributions](Contributions)
 - [Meeting minutes](Meeting-Minutes)
