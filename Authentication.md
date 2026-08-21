@@ -22,10 +22,13 @@ The trade-off is that CSRF protection becomes relevant. See "Known gaps" below.
 1. `POST /users/login` receives an email and password.
 2. `AuthenticationManager` verifies them, using `FairShareUserDetailsService` to load the
    user by email and `BCryptPasswordEncoder` to check the password against the stored hash.
-3. On success the resulting `Authentication` is written to the session by
+3. The session id is rotated with `changeSessionId()`. Without this the pre-login session
+   id would survive authentication, so an attacker who could get a victim to use a known
+   session id would end up sharing their authenticated session.
+4. On success the resulting `Authentication` is written to the session by
    `SecurityContextRepository`, and the response carries `Set-Cookie: JSESSIONID=...`.
-4. On every later request Spring Security restores the security context from that cookie.
-5. Application code that needs to know who is calling injects `CurrentUserProvider` and
+5. On every later request Spring Security restores the security context from that cookie.
+6. Application code that needs to know who is calling injects `CurrentUserProvider` and
    calls `currentUserId()`, which reads the id from the authenticated principal.
 
 `CurrentUserProvider` is the single seam through which the rest of the application learns
@@ -77,9 +80,16 @@ including their password.
 
 ## Rules for new frontend code
 
-* Every `fetch` to the backend needs `credentials: 'include'`. Without it the browser will
-  not send the session cookie, and will silently discard any `Set-Cookie` in the response.
-  This is the single most common way to break authentication here.
+* Use `apiFetch` from `src/api/config.js` rather than calling `fetch` directly. It sends
+  the session cookie and redirects to the login page if the backend rejects the request as
+  unauthenticated. Calling `fetch` directly means the cookie is not sent and the request
+  will fail with a 403.
+* The one exception is `getCurrentUser`, which uses a plain `fetch` because a 403 there
+  means "not logged in", which is a normal answer rather than a reason to redirect. There
+  is a comment on it saying so.
+* Routes that require a session use the `requireAuth` loader in `main.jsx`, which redirects
+  before the page renders. `apiFetch` covers the other case, where a session expires while
+  a page is already open.
 * Identity comes from `GET /users/me`, via `getCurrentUser()` in `src/api/users.js`. It
   returns `null` when there is no session, so "am I logged in" is an ordinary null check.
 * Never store user identity in `localStorage`. It is readable by any script on the page and
@@ -121,9 +131,3 @@ bind directly to the `User` entity with no constraints, so an over-long username
 MySQL and produces a 500 rather than a 400. `LoginRequest` shows the pattern; adding
 equivalent request DTOs for register and update would fix this and also stop the entity
 being bindable from the request body.
-
-**Session establishment is not covered by automated tests.** The `CurrentUserProvider`,
-`FairShareUserDetails` and `FairShareUserDetailsService` have unit tests. Login, logout and
-rejection of unauthenticated requests were verified manually with the curl commands above;
-`TestRestTemplate` was removed in Spring Boot 4 and the replacement was not wired up in
-this change.
