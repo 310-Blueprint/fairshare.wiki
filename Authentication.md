@@ -73,8 +73,10 @@ including their password.
   Inject `CurrentUserProvider` instead.
 * Scope reads by membership at the repository level rather than fetching and then checking.
   `ExpenseGroupRepository.findByIdAndMembersUserId` is the pattern to follow.
-* Prefer returning 404 over 403 when a resource exists but the caller is not permitted to
-  see it, so the response does not confirm its existence.
+* Unauthenticated requests return 401; a logged-in user who lacks permission gets 403.
+  The frontend redirects to login on 401 only, so getting this wrong sends a valid session
+  to the login page. Note the group endpoints are currently inconsistent here: `GET /groups/{id}`
+  returns 404 for a non-member while `GET /groups/{id}/members` returns 403.
 * Any new endpoint is authenticated by default. Adding it to the permit-all list in
   `SecurityConfig` should be a deliberate, justified decision.
 
