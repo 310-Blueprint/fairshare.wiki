@@ -32,35 +32,35 @@ Suah Kim (skim460)
 - Implementation of managing groups: [#4(https://github.com/se310-fairshare/fairshare/issues/4)]
 
 ### Adrian Rohrbach (aroh766) | Github: [AdRo-Coder](https://github.com/AdRo-Coder)
-- Implementation of the settlement plan: (#10[https://github.com/se310-fairshare/fairshare/issues/10]) 
-- Implementation of the landing page & navigation: (#10[https://github.com/se310-fairshare/fairshare/issues/45]) & (#46[https://github.com/se310-fairshare/fairshare/issues/46])
-- Setting up SonarCloud and SonarLint: (#20[https://github.com/se310-fairshare/fairshare/issues/20])
-- Completion of wiki contribution and meeting minutes: (#60[https://github.com/se310-fairshare/fairshare/issues/60])
+- Implementation of the settlement plan: [#10](https://github.com/se310-fairshare/fairshare/issues/10) 
+- Implementation of the landing page & navigation: [#10](https://github.com/se310-fairshare/fairshare/issues/45) & [#46](https://github.com/se310-fairshare/fairshare/issues/46)
+- Setting up SonarCloud and SonarLint: [#20](https://github.com/se310-fairshare/fairshare/issues/20)
+- Completion of wiki contribution and meeting minutes: [#60](https://github.com/se310-fairshare/fairshare/issues/60)
 - Setting up the project & Kanban board and filling it with the first issues
 
 ### Jago Sutherland (jsut161) | Github: [Jago-Sutherland](https://github.com/Jago-Sutherland)
-- added license to project: (#26[https://github.com/se310-fairshare/fairshare/issues/26])
-- added code of conduct documentation: (#25[https://github.com/se310-fairshare/fairshare/issues/25])
-- Implementation of equal expense split: (#8[https://github.com/se310-fairshare/fairshare/issues/8])
+- Addition of license to project: [#26](https://github.com/se310-fairshare/fairshare/issues/26)
+- Addition of code of conduct documentation: [#25](https://github.com/se310-fairshare/fairshare/issues/25)
+- Implementation of equal expense split: [#8](https://github.com/se310-fairshare/fairshare/issues/8)
 
 ### Johan Eger (jege510) | Github: [JohanEger](https://github.com/JohanEger)
-- Implementation of creating a group: (#3[https://github.com/se310-fairshare/fairshare/issues/3]
-- Resolving bug where all users are directed to the first user account created: (#49[https://github.com/se310-fairshare/fairshare/issues/49])
-- Addition of bug report and feature request templates: (#18[https://github.com/se310-fairshare/fairshare/issues/18])
+- Implementation of creating a group: [#3](https://github.com/se310-fairshare/fairshare/issues/3)
+- Resolving bug where all users are directed to the first user account created: [#49](https://github.com/se310-fairshare/fairshare/issues/49)
+- Addition of bug report and feature request templates: [#18](https://github.com/se310-fairshare/fairshare/issues/18)
 - Creation of issues for A2
 - Addition of acceptance criteria for most of A1 and A2
 
 ### Louis Cao (lcao350) | Github: [LouisCao1029](https://github.com/LouisCao1029)
-- Implementation of User profile: (#1[https://github.com/se310-fairshare/fairshare/issues/1])
-- Resolved Log4j vunlerability: (#33[https://github.com/se310-fairshare/fairshare/issues/33])
+- Implementation of User profile: [#1](https://github.com/se310-fairshare/fairshare/issues/1)
+- Resolved Log4j vunlerability: [#33](https://github.com/se310-fairshare/fairshare/issues/33)
 
 ### Suah Kim (skim460) | Github: [mirosgithub](https://github.com/mirosgithub)
-- Implementation of adding expenses manually: (#6[https://github.com/se310-fairshare/fairshare/issues/6])
-- Documenting contributor guidelines: (#24[https://github.com/se310-fairshare/fairshare/issues/24]) 
-- Resolved bug regarding Logback Core: (#32[https://github.com/se310-fairshare/fairshare/issues/32])
-- Addition of pull request template: (#35[https://github.com/se310-fairshare/fairshare/issues/35])
+- Implementation of adding expenses manually: [#6](https://github.com/se310-fairshare/fairshare/issues/6)
+- Documenting contributor guidelines: [#24](https://github.com/se310-fairshare/fairshare/issues/24) 
+- Resolved bug regarding Logback Core: [#32](https://github.com/se310-fairshare/fairshare/issues/32)
+- Addition of pull request template: [#35](https://github.com/se310-fairshare/fairshare/issues/35)
 
 ### Jason Huang (jhua455) | Github: [Shio-y](https://github.com/Shio-y)
-- Implementation of displaying each person's expenses: (#9[https://github.com/se310-fairshare/fairshare/issues/9])
-- Addition of brief project description: (#27[https://github.com/se310-fairshare/fairshare/issues/27])
-- Resolved bug regarding Nano ID: (#58[https://github.com/se310-fairshare/fairshare/issues/58])
+- Implementation of displaying each person's expenses: [#9](https://github.com/se310-fairshare/fairshare/issues/9)
+- Addition of brief project description: [#27](https://github.com/se310-fairshare/fairshare/issues/27)
+- Resolved bug regarding Nano ID: [#58](https://github.com/se310-fairshare/fairshare/issues/58)
