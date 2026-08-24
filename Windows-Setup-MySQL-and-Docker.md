@@ -27,9 +27,11 @@ https://docs.docker.com/desktop/setup/install/windows-install/
 
 create a .env file inside backend in fairshare:
 
+```markdown
 spring.datasource.url=jdbc:mysql://localhost:3306/fairshare
 spring.datasource.username=fairshare_dev
 spring.datasource.password=your-local-password
+```
 
 Replace `your-local-password` with a password used only for local development, and use the same
 value when creating the user in step 4.
