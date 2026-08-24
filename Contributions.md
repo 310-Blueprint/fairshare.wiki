@@ -43,6 +43,7 @@ Suah Kim (skim460)
 - Addition of code of conduct documentation: [#25](https://github.com/se310-fairshare/fairshare/issues/25)
 - Implementation of equal expense split: [#8](https://github.com/se310-fairshare/fairshare/issues/8)
 - Resolved Jackson Databind vulnerability [#31](https://github.com/se310-fairshare/fairshare/issues/31)
+- Completed MySQL persistence (Windows) setup guide
 
 ### Johan Eger (jege510) | Github: [JohanEger](https://github.com/JohanEger)
 - Implementation of creating a group: [#3](https://github.com/se310-fairshare/fairshare/issues/3)
