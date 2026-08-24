@@ -10,35 +10,33 @@ the integration test, creating the local database, and setting the environment v
 
 ## One-time setup
 
-### 1. Install MySQL 8.4
+### 1. Install Java21 and Node.js ###
 
-To be written: which installer to use, selecting version 8.4 rather than the default latest release,
-whether `mysql` is placed on `PATH`, and the administrative sign-in that results.
+Install Java 21 if you use an older version, and update JAVA_HOME and path.
+Install Node.js (MSI installer recommended) and update path.
 
-### 2. Install a Docker runtime
+### 1. Install MySQL 8.0.4
 
-To be written: Docker Desktop with the WSL 2 backend, and whether Testcontainers requires any
-configuration beyond installing it.
+Go to https://dev.mysql.com/downloads/installer/ and select either installer. When installing, it is recommended to select "install Workbench" unless you already have a MySQL interface installed.
 
-### 3. Set environment variables
+### 3. Install a Docker runtime
 
-For the current session:
+https://docs.docker.com/desktop/setup/install/windows-install/
 
-```powershell
-$env:SPRING_DATASOURCE_URL = "jdbc:mysql://localhost:3306/fairshare"
-$env:SPRING_DATASOURCE_USERNAME = "fairshare_dev"
-$env:SPRING_DATASOURCE_PASSWORD = "your-local-password"
-```
+### 4. Set environment variables
+
+create a .env file inside backend in fairshare:
+
+spring.datasource.url=jdbc:mysql://localhost:3306/fairshare
+spring.datasource.username=fairshare_dev
+spring.datasource.password=your-local-password
 
 Replace `your-local-password` with a password used only for local development, and use the same
 value when creating the user in step 4.
 
-To be written: how to persist these so that they survive a new terminal and are visible to IDE run
-configurations.
+### 5. Create the database and user
 
-### 4. Create the database and user
-
-Sign in to MySQL as an administrative user, then:
+Sign in to MySQL as an administrative user (using Workbench if you installed it, you must first select the MySQL server on the home page), then run:
 
 ```sql
 CREATE DATABASE fairshare;
@@ -47,11 +45,9 @@ GRANT ALL PRIVILEGES ON fairshare.* TO 'fairshare_dev'@'localhost';
 FLUSH PRIVILEGES;
 ```
 
-To be written: verifying that the new user can sign in with the same credentials the backend uses.
+### 6. Verify the stack
 
-### 5. Verify the stack
-
-Run the backend verification. Testcontainers starts a throwaway MySQL container and never uses the
+Run the backend verification. Open a terminal in Docker and navigate to fairshare Testcontainers starts a throwaway MySQL container and never uses the
 local database or its credentials.
 
 ```powershell
@@ -71,12 +67,3 @@ Run the application, which does use the local database through the environment v
 Expected log lines: `Database JDBC URL [jdbc:mysql://localhost:3306/fairshare]`,
 `Tomcat started on port 8080`, and `Started FairShareApplication`. A 404 from `/` is expected unless
 a root route has been implemented. Stop with Ctrl+C.
-
-## Every dev session
-
-To be written: what has to be started before the verification and the application, and whether
-anything registers itself to start at login.
-
-## Troubleshooting
-
-To be written.
