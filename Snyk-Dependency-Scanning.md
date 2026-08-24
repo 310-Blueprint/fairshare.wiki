@@ -16,8 +16,9 @@ requires continuous monitoring and notification, but does not require Snyk to wr
 repository. This follows least privilege: no Snyk API token, GitHub personal access token, or
 other credential is stored in the repository or GitHub Actions.
 
-Read-only monitoring does not run pull-request checks or create automatic remediation pull
-requests. Dependency remediations are instead tracked through team-approved GitHub issues and
+Pull-requests are automatically checked once created. Every new push to the pull-request restarts the check again.
+Vulnerabilities found in an pull-request need to be direclty resolved by the assignee.
+Dependency remediations are instead tracked through team-approved GitHub issues and
 ordinary reviewed pull requests.
 
 ## Initial scan
