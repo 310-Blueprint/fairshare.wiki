@@ -64,12 +64,13 @@ Review table:
 - Attendees: Aditeya, Suah, Jago, Jason, Johan, Adrian, Louis
 
 #### Minutes:
-Updating each other on the current state of assigned tasks:
+Updating each other on the current state of assigned tasks.
+
 Allocation of upcoming work & tasks:
-Louis - finish user profile
-Jago - code of conduct and license documentation
-Adrian - user groups implementation
-Adi - sonar setup and database
-Jason - wiki minutes and brief
-Johan - Finish acceptance criteria for A2
+- Louis - finish user profile
+- Jago - code of conduct and license documentation
+- Adrian - user groups implementation
+- Adi - sonar setup and database
+- Jason - wiki minutes and brief
+- Johan - Finish acceptance criteria for A2
 
