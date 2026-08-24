@@ -14,6 +14,8 @@ Suah Kim (skim460)
 
 - Set up Snyk read-only monitoring for the FairShare Maven backend and npm frontend under:
   [issue #21](https://github.com/se310-fairshare/fairshare/issues/21).
+- Replaced the read-only Snyk setup with the GitHub Cloud App and enabled automatic Fix PRs:
+  [issue #62](https://github.com/se310-fairshare/fairshare/issues/62).
 - Verified the initial scan results and audited all eight transitive backend findings against
   the Maven dependency tree and upstream security advisories.
 - Created four atomic, unassigned remediation issues:
