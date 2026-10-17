@@ -74,3 +74,26 @@ Allocation of upcoming work & tasks:
 - Jason - wiki minutes and brief
 - Johan - Finish acceptance criteria for A2
 
+### Monday 21.09.2026
+
+#### Minutes:
+Task allocation was finalized:
+
+- Orion — Receipt scanning
+- Caitlin — Foreign currency setting
+- Navini — Individual debt tracking
+- Julianne — Recurring expenses
+- Alyza — Expense history with editing and deletion
+- Abbey — Export group data
+
+### Monday 12.10.2026
+
+#### Minutes:
+A rebase meeting was held to discuss and agree upon additional work:
+
+- Refactor the `GroupExpense` class
+- Implement a new UI design
+- Consolidate the Flyway migrations
+- Refactor the code to address SonarQube quality issues
+
+These were assigned to members who had finished their sections early
