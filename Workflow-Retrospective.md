@@ -101,3 +101,25 @@ applied consistently until near the end of development, once the gap was spotted
 project start, and enforce them automatically rather than relying on memory. A
 branch-name check and a commit-message hook (or PR check) would have caught these
 deviations at creation time instead of leaving them in the history.
+
+### Rebasing an Existing Feature Branch
+
+While working on ticket #11 (expense history with editing and deletion), Alyza's
+feature branch fell behind `upstream/main`, which had since received merged changes,
+including an updated database migration baseline. To catch up, she rebased the branch
+after it had already been pushed to the group's fork. This caused README conflicts
+that had to be resolved mid-rebase, and because the rebase gave her commits new IDs,
+the local and remote branch histories diverged. The only way to update the branch and
+its existing PR was to rewrite the remote history with `git push --force-with-lease`.
+
+Rewriting the history of a branch that's already been pushed is risky, and we only got
+away with it because no one else was working on that branch and neither main branch
+was affected. Had a teammate branched off it or pushed to it, their work could have
+been overwritten or left conflicting.
+
+**Takeaway:** the branch should have been synced with `upstream/main` earlier and more
+often, so it never drifted far enough to need a large rebase and README/migration
+conflicts. Rebasing before the first push, or merging `upstream/main` into the branch
+once it was shared, would have avoided the force push entirely. When a force push is
+unavoidable, `--force-with-lease` is the safer option since it refuses to overwrite
+unexpected remote changes.
