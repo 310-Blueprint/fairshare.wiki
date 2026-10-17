@@ -76,8 +76,10 @@ Allocation of upcoming work & tasks:
 
 ### Monday 21.09.2026
 
+- Attendees: All team members
+
 #### Minutes:
-Task allocation was finalized:
+The task allocation for the remaining features was finalized:
 
 - Orion — Receipt scanning
 - Caitlin — Foreign currency setting
@@ -86,14 +88,34 @@ Task allocation was finalized:
 - Alyza — Expense history with editing and deletion
 - Abbey — Export group data
 
-### Monday 12.10.2026
+A rough completion target of one week was agreed upon, after which the team would check in and review progress. Reviewers were assigned based on who was available.
+
+### Monday 05.10.2026
+
+- Attendees: Alyza, Caitlin, Navini, Abbey, and the lecturer
 
 #### Minutes:
-A rebase meeting was held to discuss and agree upon additional work:
+The group met with the lecturer to clarify the expected issue and development workflow.
 
-- Refactor the `GroupExpense` class
-- Implement a new UI design
-- Consolidate the Flyway migrations
-- Refactor the code to address SonarQube quality issues
+The team initially attempted to transfer the existing issues automatically. When this did not work, it was agreed that the issues would be duplicated manually so the required work and project history could still be tracked correctly.
 
-These were assigned to members who had finished their sections early
+### Monday 12.10.2026
+
+- Attendees: All team members
+
+#### Minutes:
+The team met to discuss the final work required before submission.
+
+The team agreed that parts of the codebase should be reorganized and refactored to improve maintainability. This included separating responsibilities currently grouped within `ExpenseGroupService` and consolidating the Flyway migrations into a cleaner baseline.
+
+The team also reviewed the SonarQube failure, identified that the reported quality problems needed to be resolved, and agreed to fix them before submission.
+
+The desktop interface was difficult to navigate efficiently during testing, so the team agreed that the UI should be redesigned before the presentation. A mobile-responsive interface was also considered necessary because receipt scanning requires access to a mobile device and camera.
+
+The following issues were created, approved, and assigned during the meeting:
+
+- #81 — Refactor `ExpenseGroupService` — Alyza
+- #82 — SonarQube quality fixes — Orion
+- #83 — Desktop responsive redesign — Abbey
+- #84 — Mobile-responsive interface — Caitlin
+- #85 — Refactor and consolidate Flyway migrations — Julianne
