@@ -5,7 +5,14 @@ Jago Sutherland (jsut161),
 Jason Huang (jhua455),
 Johan Eger (jege510),
 Louis Cao (lcao350),
-Suah Kim (skim460)
+Suah Kim (skim460), 
+Abbey Martinez (Tech-A), 
+Alyza So (aso060), 
+Caitlin Kuan (Breadeadd), 
+Julianne Gabas (julianne-gabas), 
+Navini Ariyasinghe (naviniii), 
+Orion Lim (olim735)
+
 
 
 ## Contributions
@@ -68,3 +75,26 @@ Suah Kim (skim460)
 - Implementation of displaying each person's expenses: [#9](https://github.com/se310-fairshare/fairshare/issues/9)
 - Addition of brief project description: [#27](https://github.com/se310-fairshare/fairshare/issues/27)
 - Resolved bug regarding Nano ID: [#58](https://github.com/se310-fairshare/fairshare/issues/58)
+
+### Abbey Martinez (amar379) | Github: [Tech-A](https://github.com/Tech-A)
+- Implementation of saving and exporting group data: [#12](https://github.com/se310-fairshare/fairshare/issues/12)
+- Implementation of the desktop responsive redesign: [#83](https://github.com/se310-fairshare/fairshare/issues/83)
+
+### Alyza So (aso060) | Github: [aso060](https://github.com/aso060)
+- Implementation of expense history with editing and deletion: [#11](https://github.com/se310-fairshare/fairshare/issues/11)
+
+### Caitlin Kuan (ckua141) | Github: [Breadeadd](https://github.com/breadeadd)
+- Implementation of recording expenses in a foreign currency: [#14](https://github.com/se310-fairshare/fairshare/issues/14)
+- Implementation of the mobile responsive layout: [#84](https://github.com/se310-fairshare/fairshare/issues/84)
+
+### Julianne Gabas (jgab318) | Github: [julianne-gabas](https://github.com/julianne-gabas)
+- Implementation of recurring expenses: [#13](https://github.com/se310-fairshare/fairshare/issues/13)
+- Consolidation of Flyway migrations into a single baseline migration: [#85](https://github.com/se310-fairshare/fairshare/issues/85)
+
+### Navini Ariyasinghe (kari487) | Github: [naviniii](https://github.com/naviniii)
+- Implementation of individual debt tracking outside of groups: [#2](https://github.com/se310-fairshare/fairshare/issues/2)
+- Implementation of the monthly individual spending overview: [#16](https://github.com/se310-fairshare/fairshare/issues/16)
+
+###Orion Lim (olim735) | Github: [olim735](https://github.com/olim735)
+- Implementation of receipt scanning to extract expense information: [#5](https://github.com/se310-fairshare/fairshare/issues/5)
+- Resolved SonarCloud quality issues: [#82](https://github.com/se310-fairshare/fairshare/issues/82)
