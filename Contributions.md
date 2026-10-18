@@ -95,6 +95,6 @@ Orion Lim (olim735)
 - Implementation of individual debt tracking outside of groups: [#2](https://github.com/se310-fairshare/fairshare/issues/2)
 - Implementation of the monthly individual spending overview: [#16](https://github.com/se310-fairshare/fairshare/issues/16)
 
-###Orion Lim (olim735) | Github: [olim735](https://github.com/olim735)
+### Orion Lim (olim735) | Github: [olim735](https://github.com/olim735)
 - Implementation of receipt scanning to extract expense information: [#5](https://github.com/se310-fairshare/fairshare/issues/5)
 - Resolved SonarCloud quality issues: [#82](https://github.com/se310-fairshare/fairshare/issues/82)
