@@ -119,3 +119,4 @@ The following issues were created, approved, and assigned during the meeting:
 - #83 — Desktop responsive redesign — Abbey
 - #84 — Mobile-responsive interface — Caitlin
 - #85 — Refactor and consolidate Flyway migrations — Julianne
+- #16 - Monthly individual spending view — Navini
