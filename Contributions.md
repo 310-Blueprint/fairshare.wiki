@@ -6,11 +6,11 @@ Jason Huang (jhua455),
 Johan Eger (jege510),
 Louis Cao (lcao350),
 Suah Kim (skim460), 
-Abbey Martinez (Tech-A), 
+Abbey Martinez (amar379), 
 Alyza So (aso060), 
-Caitlin Kuan (Breadeadd), 
-Julianne Gabas (julianne-gabas), 
-Navini Ariyasinghe (naviniii), 
+Caitlin Kuan (ckua141), 
+Julianne Gabas (jgab318), 
+Navini Ariyasinghe (kari487), 
 Orion Lim (olim735)
 
 
@@ -82,6 +82,7 @@ Orion Lim (olim735)
 
 ### Alyza So (aso060) | Github: [aso060](https://github.com/aso060)
 - Implementation of expense history with editing and deletion: [#11](https://github.com/se310-fairshare/fairshare/issues/11)
+- Refactor to extract group balance and settlement logic out of `ExpenseGroupService`: [#81](https://github.com/se310-fairshare/fairshare/issues/81)
 
 ### Caitlin Kuan (ckua141) | Github: [Breadeadd](https://github.com/breadeadd)
 - Implementation of recording expenses in a foreign currency: [#14](https://github.com/se310-fairshare/fairshare/issues/14)
