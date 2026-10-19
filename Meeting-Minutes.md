@@ -120,3 +120,12 @@ The following issues were created, approved, and assigned during the meeting:
 - #84 — Mobile-responsive interface — Caitlin
 - #85 — Refactor and consolidate Flyway migrations — Julianne
 - #16 - Monthly individual spending view — Navini
+
+### Monday 19.10.2026
+- Attendees: All team members
+
+#### Minutes:
+The team discussed the need to update the documentation to keep up to date with the changes we've made. 
+
+The following issues were created, approved and assigned during the meeting: 
+- #93 - Update README for features merged since #87 - Caitlin 
