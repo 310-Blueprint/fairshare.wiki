@@ -128,4 +128,4 @@ The following issues were created, approved, and assigned during the meeting:
 The team discussed the need to update the documentation to keep up to date with the changes we've made. 
 
 The following issues were created, approved and assigned during the meeting: 
-- #93 - Update README for features merged since #87 - Caitlin 
+- #93 - Update README and CONTRIBUTING for features merged since #87 - Caitlin 
